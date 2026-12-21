@@ -1,3 +1,3 @@
 Project: Campus Study Guide
-Status: Approved
+Status: Pending
 
